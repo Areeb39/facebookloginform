@@ -1,0 +1,129 @@
+.main{
+    border: 2px solid rgb(244, 244, 247);
+    display: flex;
+    justify-content: space-around;
+    height: 700px;
+    width: 1330px;
+    background-color: whitesmoke;
+    background-size: cover;
+    border-radius: 5px;
+}
+.left{
+   margin-top: 190px;
+   margin-left: 100px;
+   /* height: 300px; */
+   width: 650px;
+   
+}
+.p{
+    font-size: 70px;
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 300;
+    cursor: context-menu;
+   
+}
+.p2{
+    font-size: 30px;
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    font-weight: 500;
+}
+.right{
+    border: 2px rgb(241, 240, 240) solid ; height: 350px;width:400px;
+    /* height: 250px;
+   width: 650px; */
+    border-radius: 15px;
+    background-color: white;
+   margin-top: 130px;
+   margin-left: 10px;
+   margin-right: 100px;
+}
+.input{
+    height: 30px ;
+    width: 350px;
+    border-radius: 7px;
+    font-size: large;
+    padding: 10px;
+    color: black;
+    border: 1px solid rgb(241, 240, 237);
+    
+}
+.input:focus{
+    outline: none;
+    border: 1px solid rgb(100, 100, 248);
+    box-shadow: 1px 1px 5px rgb(103, 103, 199) , -1px -1px 5px rgb(89, 89, 182);
+}
+*{
+    margin: 0;
+   
+}
+.login{
+    background-color: blue;
+     height: 40px;
+    width: 375px;
+    border-radius: 7px;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    border: none;
+}
+.login:focus{
+    /* background-color: white;
+    color: blue;
+    border: 1px solid blue; */
+    height: 40px;
+    width: 390px;
+    cursor: pointer;
+}
+.login:hover{
+    cursor: pointer;
+}
+.create{
+     background-color: rgb(9, 194, 74);
+     color: white;
+     border: none;
+     height: 50px;
+     width: 200px;
+     font-size: medium;
+     font-weight: bold;
+     border-radius: 10px;
+}
+.create:focus{
+    /* background-color: aliceblue;
+    color:rgb(180, 178, 178);
+    border: 1px solid rgb(180, 178, 178); */
+    height: 50px;
+    width: 220px;
+    cursor: pointer;
+}
+.button{
+    height: 50px;
+    width: 280px;
+}
+
+a{
+    color:blue;
+}
+h1{
+    font-size: 50px;
+}
+.right2{
+    display: flex;
+    justify-content: space-between 200px;
+    text-align: center;
+    margin-top: 70px;
+    margin-left: 34px;
+
+}
+a{
+    text-decoration: none;
+   
+}
+.para{
+    margin-left: 5px;
+    font-size: larg;
+}
+.abc{
+    font-size: large;
+    color: black;
+}
